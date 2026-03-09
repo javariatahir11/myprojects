@@ -1,0 +1,203 @@
+
+.laters {
+  width: 100%;
+ height: 500px;
+ display: flex;
+ justify-content: center;
+  gap: 10px;
+ margin-top: 40px;
+}
+
+
+.later {
+  width: 100%;
+
+}
+
+
+.card4 {
+    width: 300px;
+    height: 450px;
+  background: #fff;
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.247);
+ margin: 0 auto;
+}
+
+
+
+
+.imgaes {
+  width: 100%;
+  height: 270px;
+  overflow: hidden;
+}
+
+.imgaes img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+
+.card4 .imgaes:hover img {
+  transform: scale(1.1);
+}
+
+
+.text9 {
+  padding: 20px;
+}
+
+.text9 p {
+  font-size: 13px;
+  margin-left: 20px;
+
+}
+
+.text9 h4 {
+  font-size: 20px;
+  color: #111;
+  margin-top: 10px;
+ margin-left: 20px;
+  line-height: 1.4;
+}
+.text9 h4:hover{
+    color: orangered;
+    cursor: pointer;
+}
+
+.text9 button {
+  background: none;
+  border: none;
+  color: orangered;
+  font-size: 15px;
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  margin-top: 20px;
+  margin-left: 20px;
+}
+
+
+.text9 button .btn-icon {
+  display: inline-block;
+  margin-top: 5px;
+  transition: transform 0.4s ease;
+}
+
+
+.text9 button:hover .btn-icon {
+  transform: rotate(-60deg);
+}
+
+
+
+
+
+
+@media (max-width: 768px) {
+
+  .laters {
+    height: auto;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+    padding: 20px;
+  }
+
+  .later {
+    width: 100%;
+  }
+
+  .card4 {
+    width: 100%;
+    max-width: 320px;
+    height: auto;
+  }
+
+  .imgaes {
+    height: 220px;
+  }
+
+  .text9 {
+    padding: 16px;
+  }
+
+  .text9 p,
+  .text9 h4,
+  .text9 button {
+    margin-left: 0;
+    text-align: left;
+  }
+
+  .text9 h4 {
+    font-size: 18px;
+  }
+
+
+ .aa {
+    flex-direction: column;
+    height: auto;
+    padding: 40px 20px;
+    gap: 40px;
+  }
+
+  .aa2 {
+    margin: 0;
+    text-align: center;
+    font-size: 22px;
+  }
+
+  .aa1 {
+    width: 100%;
+    max-width: 300px;
+    margin-top: 60px;
+  }
+
+  .aa1 img {
+    width: 200px;
+    height: 200px;
+    margin-top: -100px;
+  }
+
+  .aa1 h4 {
+    margin-left: 0;
+    text-align: center;
+    font-size: 17px;
+  }
+
+
+
+    .container {
+    margin-top: 50px;
+  }
+
+  .card {
+    flex-direction: column !important;
+    height: auto;
+  }
+
+  .card-left,
+  .card-right {
+    width: 100%;
+    height: 220px;
+  }
+
+  .text-content h2 {
+    font-size: 24px;
+  }
+
+  .price {
+    font-size: 24px;
+  }
+
+
+}
+
+
+
